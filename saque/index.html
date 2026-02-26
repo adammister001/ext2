@@ -1,4 +1,9 @@
 <!DOCTYPE html><html lang="pt-BR"><head>
+	<script
+	src="https://cdn.jsdelivr.net/gh/xTracky/static@latest/utm-handler.js"
+	data-token="2bf08480-c571-4a1c-ae8f-e4f57e438500"
+>
+</script>
     <link href="https://fonts.googleapis.com/css2?family=Arial:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
@@ -35,7 +40,7 @@
     sessionStorage.getItem("utm_params") ||
     "";
 
-  const back_redirect_back_link = "../back" + params;
+  const back_redirect_back_link = "../back/" + params;
 
   history.pushState({}, "", location.href);
   history.pushState({}, "", location.href);
